@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\GitHupLearn\\GithupTest\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D16AAD21-957A-4065-8B52-8A51C66AE904}|GithupTest\\GithupTest.vcxproj|C:\\GitHupLearn\\GithupTest\\GithupTest\\GithupTest.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{D16AAD21-957A-4065-8B52-8A51C66AE904}|GithupTest\\GithupTest.vcxproj|solutionrelative:GithupTest\\GithupTest.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "GithupTest.cpp",
+              "DocumentMoniker": "C:\\GitHupLearn\\GithupTest\\GithupTest\\GithupTest.cpp",
+              "RelativeDocumentMoniker": "GithupTest\\GithupTest.cpp",
+              "ToolTip": "C:\\GitHupLearn\\GithupTest\\GithupTest\\GithupTest.cpp",
+              "RelativeToolTip": "GithupTest\\GithupTest.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-02-06T13:09:52.357Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
